@@ -1,0 +1,14 @@
+.web-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background: #193364;
+}
+img {
+    margin-top: 20px;
+    height: 100%;
+}
+body, html {
+    background: #193364;
+}

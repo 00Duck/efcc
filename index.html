@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>EFCC</title>
+    <link rel='stylesheet' href='main.css'>
+    <script>
+        function changeImage(img) {
+            var currentSrc = img.src;
+            if (currentSrc.includes("image1.png")) {
+                img.src = "image2.png";
+            } else {
+                img.src = "image1.png";
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="web-content">
+        <img src="image1.png" onclick="changeImage(this)" />
+    </div>
+</body>
+</html>
